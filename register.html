@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register for AAGAAZ’25 — Workshops · MUN · Hackathons | GDG SUI</title>
+    <meta name="description" content="Secure your spot at AAGAAZ’25! Register for Web3 & AI workshops, Hackathon, Model United Nations, cultural activities, and more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/code_html/styles.css">
+    
+</head>
+<body class="gdg-theme min-h-screen flex flex-col items-center">
+    <!-- Header Section -->
+    <header class="w-full py-6 px-4 md:px-8 lg:px-12 flex flex-col md:flex-row justify-between items-center bg-white border-b border-gray-200">
+        <div class="flex items-center space-x-4 mb-4 md:mb-0">
+            <img src="/code_html/assets/logo.jpg" alt="GDG Logo" class="rounded-full w-16 h-16">
+            <h1 class="text-3xl font-bold"><span class="gdg-blue">AAGAAZ</span><span class="text-gray-800">'25</span></h1>
+        </div>
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex space-x-4">
+            <a href="/code_html/index.html" class="text-gray-700 hover:text-gray-500 transition-colors">Home</a>
+            <a href="/code_html/pages/about.html" class="text-gray-700 hover:text-gray-500 transition-colors">About</a>
+            <a href="/code_html/pages/event.html" class="text-gray-700 hover:text-gray-500 transition-colors">Events</a>
+            <a href="/code_html/pages/register.html" class="text-gray-700 font-bold hover:text-gray-500 transition-colors">Register</a>
+        </nav>
+        <!-- Mobile Menu Button -->
+        <button id="menu-button" class="md:hidden text-gray-700 focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+        </button>
+    </header>
+    <!-- Mobile Menu -->
+    <nav id="mobile-menu" class="mobile-menu md:hidden w-full bg-white border-b border-gray-200 flex flex-col items-center space-y-4 py-4">
+        <a href="/code_html/index.html" class="text-gray-700 hover:text-gray-500 transition-colors">Home</a>
+        <a href="/code_html/pages/about.html" class="text-gray-700 hover:text-gray-500 transition-colors">About</a>
+        <a href="/code_html/pages/event.html" class="text-gray-700 hover:text-gray-500 transition-colors">Events</a>
+        <a href="/code_html/pages/register.html" class="text-gray-700 font-bold hover:text-gray-500 transition-colors">Register</a>
+    </nav>
+
+    <!-- Main Content for Register Page -->
+    <main class="w-full flex-grow p-4 md:p-8 lg:p-12">
+        <section id="hero" class="mb-12 text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-gray-800 mb-4">
+                AAGAAZ’25 Registration is Open!
+            </h2>
+            <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-4">
+                Choose your events, secure your seat, and be part of 3 days of innovation, leadership, and culture.
+            </p>
+        </section>
+        
+        <!-- Registration Options Section -->
+        <section id="registration-options" class="mb-12">
+            <h3 class="text-3xl md:text-4xl font-bold text-center mb-8"><span class="gdg-blue">Registration</span> for <span class="gdg-yellow">B.Tech, BCA, MCA, BBA, etc.</span></h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Day 1 Combined Event Card -->
+                <div class="gdg-card p-6 rounded-xl border-t-4 border-gdg-red card-shadow-red">
+                    <h4 class="text-2xl font-bold mb-2">GDG Lead & Member Felicitation<br>+ Co-founder Interactive Session</h4>
+                    <p class="text-gray-600 mb-2">Honoring our vibrant community.</p>
+                    <p class="text-gray-600 mb-4">Interactive discussion with startup founders.</p>
+                    <a href="#" class="gdg-bg-red text-white px-4 py-2 rounded-full font-semibold text-sm hover:bg-opacity-80 transition-colors">Register Now</a>
+                </div>
+
+                <!-- Day 2 Events -->
+                <div class="gdg-card p-6 rounded-xl border-t-4 border-gdg-green card-shadow-green">
+                    <h4 class="text-2xl font-bold mb-2">Hack Tour Workshop (Web3)</h4>
+                    <p class="text-gray-600 mb-4">Hands-on decentralized app development.</p>
+                    <a href="#" class="gdg-bg-green text-white px-4 py-2 rounded-full font-semibold text-sm hover:bg-opacity-80 transition-colors">Register Now</a>
+                </div>
+                <div class="gdg-card p-6 rounded-xl border-t-4 border-gdg-blue card-shadow-blue">
+                    <h4 class="text-2xl font-bold mb-2">Scratch to MVP Workshop (AI Tools)</h4>
+                    <p class="text-gray-600 mb-4">Build your first MVP with no-code/AI tools.</p>
+                    <a href="#" class="gdg-bg-blue text-white px-4 py-2 rounded-full font-semibold text-sm hover:bg-opacity-80 transition-colors">Register Now</a>
+                </div>
+                
+                <!-- Combined MUN Event Card -->
+                <div class="gdg-card p-6 rounded-xl border-t-4 border-gdg-yellow card-shadow-yellow">
+                    <h4 class="text-2xl font-bold mb-2">Model United Nations (MUN) <span class="text-sm font-normal text-gdg-red">(Paid Event)</span></h4>
+                    <p class="text-gray-600 mb-2">Step into leadership & global problem-solving.</p>
+                    <p class="text-600 mb-4">Includes final debates, resolutions, and leadership showcase.</p>
+                    <a href="#" class="gdg-bg-yellow text-white px-4 py-2 rounded-full font-semibold text-sm hover:bg-opacity-80 transition-colors">Register Now</a>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- Notes for Participants Section -->
+        <section id="notes" class="mb-12">
+            <h3 class="text-3xl md:text-4xl font-bold text-center mb-6"><span class="gdg-red">Notes</span> for <span class="gdg-green">Participants</span></h3>
+            <div class="gdg-card p-6 rounded-lg text-lg text-gray-600 leading-relaxed text-center border-l-4 border-gdg-yellow">
+                <ul class="list-disc list-inside space-y-2 text-left inline-block">
+                    <li>Each event has limited seats — first come, first served.</li>
+                    <li>Certificates will be provided for select workshops & MUN.</li>
+                    <li>Bring your student ID card for entry.</li>
+                    <li>For queries: 📧 gdgsage2024@gmail.com</li>
+                </ul>
+            </div>
+        </section>
+        
+        <!-- Closing CTA Section -->
+        <section id="closing-cta" class="gdg-card p-8 rounded-xl text-center flex flex-col items-center">
+            <h3 class="text-3xl font-bold mb-4 text-gray-800">Don’t miss out — Join 500+ participants at AAGAAZ’25!</h3>
+            <p class="text-lg text-gray-600 mb-6">
+                Register Today · Become a Volunteer
+            </p>
+            <div class="mt-8 flex justify-center space-x-4">
+                <a href="#" class="gdg-bg-blue text-white px-6 py-3 rounded-full font-semibold glow-button">Register for Your Events Now</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="w-full bg-white border-t border-gray-200 py-6 px-4 md:px-8 lg:px-12 text-center text-gray-600">
+        <p>&copy; 2024 AAGAAZ'25. All rights reserved.</p>
+        <p class="mt-2">Organized by <span class="font-bold">GDG SUI | Sage University | Sunstone</span></p>
+        <div class="flex justify-center space-x-6 mt-4 text-gray-500">
+            <!-- Instagram Icon -->
+            <a href="#" aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 hover:text-gray-900 transition-colors">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+            </a>
+            <!-- LinkedIn Icon -->
+            <a href="#" aria-label="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 hover:text-gray-900 transition-colors">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+            </a>
+            <!-- Email Icon -->
+            <a href="mailto:gdgsage2024@gmail.com" aria-label="Email">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 hover:text-gray-900 transition-colors">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+            </a>
+        </div>
+    </footer>
+    <script src="script.js"></script> 
+    
+</body>
+</html>

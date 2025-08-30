@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About GDG — Google Developer Group | Community · Learning · Build</title>
+    <meta name="description" content="GDG (Google Developer Group) is an open tech community where developers, designers, students, and enthusiasts come together to learn, share, and build real-world projects.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/code_html/styles.css">
+</head>
+<body class="gdg-theme min-h-screen flex flex-col items-center">
+    <!-- Header Section -->
+    <header class="w-full py-6 px-4 md:px-8 lg:px-12 flex flex-col md:flex-row justify-between items-center bg-white border-b border-gray-200">
+        <div class="flex items-center space-x-4 mb-4 md:mb-0">
+            <!-- Replace with GDG SUI logo or placeholder -->
+            <img src="/code_html/assets/logo.jpg" alt="GDG Logo" class="rounded-full w-16 h-16">
+            <h1 class="text-3xl font-bold"><span class="gdg-blue">AAGAAZ</span><span class="text-gray-800">'25</span></h1>
+        </div>
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex space-x-4">
+            <a href="/code_html/index.html" class="text-gray-700 hover:text-gray-500 transition-colors">Home</a>
+            <a href="/code_html/pages/about.html" class="text-gray-700 font-bold hover:text-gray-500 transition-colors">About</a>
+            <a href="/code_html/pages/event.html" class="text-gray-700 hover:text-gray-500 transition-colors">Events</a>
+            <a href="/code_html/pages/register.html" class="text-gray-700 hover:text-gray-500 transition-colors">Register</a>
+        </nav>
+        <!-- Mobile Menu Button -->
+        <button id="menu-button" class="md:hidden text-gray-700 focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+        </button>
+    </header>
+    <!-- Mobile Menu -->
+    <nav id="mobile-menu" class="mobile-menu md:hidden w-full bg-white border-b border-gray-200 flex flex-col items-center space-y-4 py-4">
+        <a href="/code_html/index.html" class="text-gray-700 hover:text-gray-500 transition-colors">Home</a>
+        <a href="/code_html/pages/about.html" class="text-gray-700 font-bold hover:text-gray-500 transition-colors">About</a>
+        <a href="/code_html/pages/event.html" class="text-gray-700 hover:text-gray-500 transition-colors">Events</a>
+        <a href="/code_html/pages/register.html" class="text-gray-700 hover:text-gray-500 transition-colors">Register</a>
+    </nav>
+
+    <!-- Main Content for About Page -->
+    <main class="w-full flex-grow p-4 md:p-8 lg:p-12">
+        <section id="hero" class="mb-12 text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-gray-800 mb-4">
+                GDG — Where Developers & Ideas Grow Together
+            </h2>
+            <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
+                A community driven by curiosity — workshops, hackathons, mentorship, and real-world projects. Open for everyone.
+            </p>
+            <div class="mt-8 flex justify-center space-x-4">
+                <a href="https://chat.whatsapp.com/F0OZz8qBGp376oCzOYd1AD" class="gdg-bg-blue text-white px-6 py-3 rounded-full font-semibold glow-button">Join the Community</a>
+                <a href="/code_html/pages/event.html" class="bg-gray-200 text-gray-700 px-6 py-3 rounded-full font-semibold hover:bg-gray-300 transition-colors">Explore Events</a>
+            </div>
+        </section>
+
+        <section id="gdg-details" class="mb-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1: What is GDG? -->
+                <div class="gdg-card p-8 rounded-xl border-l-4 border-gdg-red flex flex-col items-center text-center">
+                    <h4 class="text-2xl font-bold mb-4 text-gray-800"><span class="gdg-red">What</span> is GDG?</h4>
+                    <p class="text-gray-600 leading-relaxed">
+                        Google Developer Groups (GDGs) are local communities of developers, designers, product builders, students, and tech enthusiasts. They host free and open events to share knowledge, build projects, and create a supportive ecosystem for innovation.
+                    </p>
+                </div>
+                <!-- Card 2: Our Mission -->
+                <div class="gdg-card p-8 rounded-xl border-l-4 border-gdg-yellow flex flex-col items-center text-center">
+                    <h4 class="text-2xl font-bold mb-4 text-gray-800">Our <span class="gdg-yellow">Mission</span></h4>
+                    <p class="text-gray-600 leading-relaxed">
+                        <b>Learn & Share:</b> Boost skills through workshops and hands-on sessions.<br>
+                        <b>Community Building:</b> Collaborate and mentor within the local tech ecosystem.<br>
+                        <b>Build & Ship:</b> Take ideas from concept to prototype through hackathons and sprints.<br>
+                        <b>Inclusivity:</b> A welcoming environment for everyone — beginners, students, professionals, and hobbyists.
+                    </p>
+                </div>
+                <!-- Card 3: A Brief History -->
+                <div class="gdg-card p-8 rounded-xl border-l-4 border-gdg-green flex flex-col items-center text-center">
+                    <h4 class="text-2xl font-bold mb-4 text-gray-800">A Brief <span class="gdg-green">History</span></h4>
+                    <p class="text-gray-600 leading-relaxed">
+                        GDGs started as part of Google’s developer outreach program. Over time, independent local chapters formed worldwide. Today, thousands of chapters exist, all run by volunteers, empowering developers to grow and collaborate in their local communities.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Join GDG Section -->
+        <section id="why-join" class="mb-12">
+            <h3 class="text-3xl md:text-4xl font-bold text-center mb-8"><span class="gdg-blue">Why</span> Join GDG?</h3>
+            <div class="gdg-card p-6 rounded-lg text-lg text-gray-600 leading-relaxed text-center border-l-4 border-gdg-red">
+                <ul class="list-disc list-inside space-y-2 text-left inline-block">
+                    <li>Free workshops (Android, Web, Cloud, ML, Flutter, Firebase)</li>
+                    <li>Mentorship from industry experts</li>
+                    <li>Hands-on project opportunities & hackathons</li>
+                    <li>Networking with recruiters, startups, and peers</li>
+                    <li>Certificates and badges for select programs</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Who Can Join Section -->
+        <section id="who-can-join" class="mb-12">
+            <h3 class="text-3xl md:text-4xl font-bold text-center mb-8"><span class="gdg-yellow">Who</span> Can Join?</h3>
+            <div class="gdg-card p-6 rounded-lg text-lg text-gray-600 leading-relaxed text-center border-l-4 border-gdg-green">
+                <ul class="list-disc list-inside space-y-2 text-left inline-block">
+                    <li>Students seeking internships and practical experience</li>
+                    <li>Professionals aiming to upskill</li>
+                    <li>Designers & Product Builders who want to collaborate on prototypes</li>
+                    <li>Beginners looking for a friendly space to start learning</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Closing CTA Section -->
+        <section id="closing-cta" class="gdg-card p-8 rounded-xl text-center flex flex-col items-center">
+            <h3 class="text-3xl font-bold mb-4 text-gray-800">Ready to start your journey?</h3>
+            <div class="mt-8 flex justify-center space-x-4">
+                <a href="https://chat.whatsapp.com/F0OZz8qBGp376oCzOYd1AD" class="gdg-bg-blue text-white px-6 py-3 rounded-full font-semibold glow-button">Join Our Community</a>
+                <a href="/code_html/pages/register.html" class="gdg-bg-blue text-white px-6 py-3 rounded-full font-semibold glow-button">Register</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="w-full bg-white border-t border-gray-200 py-6 px-4 md:px-8 lg:px-12 text-center text-gray-600">
+        <p>&copy; 2024 AAGAAZ'25. All rights reserved.</p>
+        <p class="mt-2">Organized by <span class="font-bold">GDG SUI | Sage University | Sunstone</span></p>
+    </footer>
+    <script src="script.js"></script> 
+    
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AAGAAZ’25 — Uniting Youth & Tech | GDG SUI</title>
+    <meta name="description" content="AAGAAZ’25 is a 3-day celebration of innovation, collaboration, and culture at Sage University Indore. Workshops, hackathons, MUN, fun activities, and more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/code_html/styles.css">
+</head>
+<body class="gdg-theme min-h-screen flex flex-col items-center">
+    <!-- Header Section -->
+    <header class="w-full py-6 px-4 md:px-8 lg:px-12 flex flex-col md:flex-row justify-between items-center bg-white border-b border-gray-200">
+        <div class="flex items-center space-x-4 mb-4 md:mb-0">
+            <!-- Replace with GDG SUI logo or placeholder -->
+            <img src="/code_html/assets/logo.jpg" alt="GDG Logo" class="rounded-full w-16 h-16">
+            <h1 class="text-3xl font-bold"><span class="gdg-blue">AAGAAZ</span><span class="text-gray-800">'25</span></h1>
+        </div>
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex space-x-4">
+            <a href="/code_html/index.html" class="text-gray-700 hover:text-gray-500 transition-colors">Home</a>
+            <a href="/code_html/pages/about.html" class="text-gray-700 hover:text-gray-500 transition-colors">About</a>
+            <a href="/code_html/pages/event.html" class="text-gray-700 font-bold hover:text-gray-500 transition-colors">Events</a>
+            <a href="/code_html/pages/register.html" class="text-gray-700 hover:text-gray-500 transition-colors">Register</a>
+        </nav>
+        <!-- Mobile Menu Button -->
+        <button id="menu-button" class="md:hidden text-gray-700 focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+        </button>
+    </header>
+    <!-- Mobile Menu -->
+    <nav id="mobile-menu" class="mobile-menu md:hidden w-full bg-white border-b border-gray-200 flex flex-col items-center space-y-4 py-4">
+        <a href="/code_html/index.html" class="text-gray-700 hover:text-gray-500 transition-colors">Home</a>
+        <a href="/code_html/pages/about.html" class="text-gray-700 hover:text-gray-500 transition-colors">About</a>
+        <a href="/code_html/pages/event.html" class="text-gray-700 font-bold hover:text-gray-500 transition-colors">Events</a>
+        <a href="/code_html/pages/register.html" class="text-gray-700 hover:text-gray-500 transition-colors">Register</a>
+    </nav>
+
+    <!-- Main Content for Event Page -->
+    <main class="w-full flex-grow p-4 md:p-8 lg:p-12">
+        <section id="hero" class="mb-12 text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-gray-800 mb-4">
+                AAGAAZ’25 — Uniting Youth & Tech
+            </h2>
+            <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-4">
+                3 Days · 500+ Attendees · Innovation · Leadership · Culture
+            </p>
+            <p class="text-lg md:text-xl font-bold text-gray-700 mb-2">
+                Date: September 17–19, 2025
+            </p>
+            <p class="text-lg md:text-xl text-gray-600 mb-8">
+                Venue: Sage University, Indore
+            </p>
+            <div class="mt-8 flex justify-center space-x-4">
+                <a href="/code_html/pages/register.html" class="gdg-bg-blue text-white px-6 py-3 rounded-full font-semibold glow-button">Register Now</a>
+                <a href="#schedule" class="gdg-bg-blue text-white px-6 py-3 rounded-full font-semibold glow-button">See Full Schedule</a>
+            </div>
+        </section>
+
+        <section id="about-fest" class="mb-12">
+            <h3 class="text-3xl md:text-4xl font-bold text-center mb-6"><span class="gdg-red">About</span> the Fest</h3>
+            <div class="gdg-card p-6 rounded-lg text-lg text-gray-600 leading-relaxed text-center border-l-4 border-gdg-yellow">
+                <p>
+                    AAGAAZ’25 is a vibrant 3-day student-driven fest hosted by GDG Sage University Indore. It brings together students, startups, innovators, and leaders to explore the future of technology, entrepreneurship, leadership, and culture.
+                </p>
+                <p class="mt-4">
+                    Expect workshops, hackathons, pitch competitions, MUN conferences, cultural evenings, and networking opportunities — all under one roof.
+                </p>
+            </div>
+        </section>
+
+        <!-- Schedule Section -->
+        <section id="schedule" class="mb-12">
+            <h3 class="text-3xl md:text-4xl font-bold text-center mb-8"><span class="gdg-green">Event</span> <span class="gdg-blue">Schedule</span></h3>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Day 1 Card -->
+                <div class="gdg-card p-6 rounded-xl border-t-4 border-gdg-red card-shadow-red">
+                    <h4 class="text-2xl font-bold mb-2">Day 1 — <span class="text-gray-500">September 17, 2025</span></h4>
+                    <p class="text-sm text-gray-500 mb-4">📍 Venue: Kalpvriksha Auditorium</p>
+                    <ul class="space-y-3">
+                        <li>
+                            <h5 class="font-semibold text-gray-800">GDG Lead & Member Felicitation Program</h5>
+                            <p class="text-gray-500 text-sm">Honoring outstanding contributions by our community members.</p>
+                        </li>
+                        <li>
+                            <h5 class="font-semibold text-gray-800">Co-founder Interactive Session</h5>
+                            <p class="text-gray-500 text-sm">Real-world entrepreneurial insights from industry leaders.</p>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Day 2 Card -->
+                <div class="gdg-card p-6 rounded-xl border-t-4 border-gdg-yellow card-shadow-yellow">
+                    <h4 class="text-2xl font-bold mb-2">Day 2 — <span class="text-gray-500">September 18, 2025</span></h4>
+                    <p class="text-sm text-gray-500 mb-4">📍 Venue: Seminar Hall (IMS)</p>
+                    <ul class="space-y-3">
+                        <li>
+                            <h5 class="font-semibold text-gray-800">Hack Tour Workshop (Web3)</h5>
+                            <p class="text-gray-500 text-sm">Hands-on workshop exploring decentralized applications and blockchain.</p>
+                        </li>
+                        <li>
+                            <h5 class="font-semibold text-gray-800">Scratch to MVP Workshop (AI Tools)</h5>
+                            <p class="text-gray-500 text-sm">Learn how to build Minimum Viable Products using no-code and AI-based tools.</p>
+                        </li>
+                        <li>
+                            <h5 class="font-semibold text-gray-800">Model United Nations (MUN)</h5>
+                            <p class="text-gray-500 text-sm">Students step into the roles of global leaders to debate and draft solutions for world issues.</p>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Day 3 Card -->
+                <div class="gdg-card p-6 rounded-xl border-t-4 border-gdg-green card-shadow-green">
+                    <h4 class="text-2xl font-bold mb-2">Day 3 — <span class="text-gray-500">September 19, 2025</span></h4>
+                    <p class="text-sm text-gray-500 mb-4">📍 Venue: Kalpvriksha Auditorium</p>
+                    <ul class="space-y-3">
+                        <li>
+                            <h5 class="font-semibold text-gray-800">Model United Nations (MUN) – Continuation</h5>
+                            <p class="text-gray-500 text-sm">Final rounds of debates, resolutions, and presentations.</p>
+                        </li>
+                        <li>
+                            <h5 class="font-semibold text-gray-800">Fun Activities & Closing Ceremony</h5>
+                            <p class="text-gray-500 text-sm">Games, networking, prize distribution, and a cultural celebration to conclude the fest.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Highlights Section -->
+        <section id="highlights" class="mb-12">
+            <h3 class="text-3xl md:text-4xl font-bold text-center mb-8"><span class="gdg-red">Key</span> <span class="gdg-yellow">Highlights</span></h3>
+            <div class="gdg-card p-6 rounded-lg text-lg text-gray-600 leading-relaxed text-center border-l-4 border-gdg-blue">
+                <ul class="list-disc list-inside space-y-2 text-left inline-block">
+                    <li>500+ Attendees — Students, startups, and industry leaders.</li>
+                    <li>Tech Focus: AI, Web3, AR/VR, blockchain, product design.</li>
+                    <li>Hands-on Workshops: AI tools, Web3, design thinking, no-code development.</li>
+                    <li>Pitch Competitions & Hackathons — Startup ideas and prototypes on stage.</li>
+                    <li>Model United Nations (MUN) — Global policy, leadership, and debate.</li>
+                    <li>Experience Zones & Stalls — Explore AR/VR demos, startup booths, and partner showcases.</li>
+                    <li>Cultural Evenings — Open mic, stand-up, music, and dance.</li>
+                    <li>Networking Opportunities — Meet peers, mentors, recruiters, and industry professionals.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Contact & Community Section -->
+        <section id="contact" class="mb-12">
+            <h3 class="text-3xl md:text-4xl font-bold text-center mb-8"><span class="gdg-blue">Contact</span> & <span class="gdg-green">Community</span></h3>
+            <div class="gdg-card p-6 rounded-lg text-lg text-gray-600 leading-relaxed text-center border-l-4 border-gdg-red">
+                <ul class="list-disc list-inside space-y-2 text-left inline-block">
+                    <li>📧 Email: gdgsage2024@gmail.com</li>
+                    <li>📍 Venue: Sage University, Indore</li>
+                    <li>🔗 Socials: <a href ="https://www.instagram.com/gdg_sage.university?igsh=aWJjMzA4cmJ3N2ow" class="text-blue-600 underline">Instagram</a>|
+                                     <a href ="#" class = "text-blue-600 underline">LinkedIn</a>|
+                                     <a href="https://gdg.community.dev/gdg-on-campus-sage-university-indore-india/" class = "text-blue-600 underline">Website</a></li>
+                    <li>💬 Join our WhatsApp group for updates and discussions: <a href="https://chat.whatsapp.com/F0OZz8qBGp376oCzOYd1AD" class="text-blue-600 underline">Join Here</a></li>
+                    
+
+                </ul>
+            </div>
+        </section>
+
+        <!-- Closing CTA Section -->
+        <section id="closing-cta" class="gdg-card p-8 rounded-xl text-center flex flex-col items-center">
+            <h3 class="text-3xl font-bold mb-4 text-gray-800">AAGAAZ’25 isn’t just an event — it’s an experience.</h3>
+            <p class="text-lg text-gray-600 mb-6">
+                Celebrate learning, leadership, and culture with us.
+            </p>
+            <div class="mt-8 flex justify-center space-x-4">
+                <a href="/code_html/pages/register.html" class="gdg-bg-blue text-white px-6 py-3 rounded-full font-semibold glow-button">Register Today</a>
+                <a href="#" class="gdg-bg-blue text-white px-6 py-3 rounded-full font-semibold glow-button">Become a Volunteer</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="w-full bg-white border-t border-gray-200 py-6 px-4 md:px-8 lg:px-12 text-center text-gray-600">
+        <p>&copy; 2024 AAGAAZ'25. All rights reserved.</p>
+        <p class="mt-2">Organized by <span class="font-bold">GDG SUI | Sage University | Sunstone</span></p>
+    </footer>
+    <script src="/code_html/srcipt.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AAGAAZ'25 - Youth Fest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body  class="gdg-theme min-h-screen flex flex-col items-center">
+    <!-- Header Section -->
+    <header class="w-full py-6 px-4 md:px-8 lg:px-12 flex flex-col md:flex-row justify-between items-center bg-white border-b border-gray-200">
+        <div class="flex items-center space-x-4 mb-4 md:mb-0">
+            <img src="/code_html/assets/logo.jpg" alt="GDG Logo" class="rounded-full w-16 h-16">
+            <h1 class="text-3xl font-bold"><span class="gdg-blue">AAGAAZ</span><span class="text-gray-800">'25</span></h1>
+        </div>
+
+     <!-- Desktop Navigation -->
+        <nav class="hidden md:flex space-x-4">
+            <a href="/code_html/index.html" class="text-gray-700 hover:text-gray-500 transition-colors">Home</a>
+            <a href="/code_html/pages/about.html" class="text-gray-700 hover:text-gray-500 transition-colors">About</a>
+            <a href="/code_html/pages/event.html" class="text-gray-700 hover:text-gray-500 transition-colors">Events</a>
+            <a href="/code_html/pages/register.html" class="text-gray-700 hover:text-gray-500 transition-colors">Register</a>
+        </nav>
+    <!-- Mobile Menu Button -->
+        <button id="menu-button" class="md:hidden text-gray-700 focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+        </button>
+    </header>
+
+    <!-- Mobile Menu -->
+    <nav id="mobile-menu" class="mobile-menu md:hidden w-full bg-white border-b border-gray-200 flex flex-col items-center space-y-4 py-4">
+        <a href="/code_html/index.html" class="text-gray-700 hover:text-gray-500 transition-colors">Home</a>
+        <a href="/code_html/pages/about.html" class="text-gray-700 hover:text-gray-500 transition-colors">About</a>
+        <a href="/code_html/pages/event.html" class="text-gray-700 hover:text-gray-500 transition-colors">Events</a>
+        <a href="/code_html/pages/register.html" class="text-gray-700 hover:text-gray-500 transition-colors">Register</a>
+    </nav>
+
+     <!-- Hero Section -->
+    <main class="w-full flex-grow p-4 md:p-8 lg:p-12">
+        <section id="hero" class="relative overflow-hidden rounded-xl mb-12">
+            <img src="/code_html/assets/cover page gdg sui.png" alt="AAGAAZ'25 Banner" class="w-full h-auto object-cover rounded-xl">
+            <div class="absolute inset-0 bg-white bg-opacity-70 flex flex-col justify-center items-center p-4 rounded-xl">
+                <h2 class="text-4xl md:text-6xl lg:text-7xl font-extrabold text-gray-800 text-center drop-shadow-lg leading-tight">
+                    <span class="gdg-blue">Innovate.</span> <span class="gdg-red">Collaborate.</span> <span class="gdg-yellow">Lead.</span>
+                </h2>
+                <p class="text-lg md:text-xl text-gray-600 mt-4 text-center">Organized by <span class="font-bold">GDG SUI | Sage University | Sunstone</span></p>
+                <div class="mt-8 flex space-x-4">
+                    <a href="/code_html/pages/event.html" class="bg-gray-200 text-gray-700 px-6 py-3 rounded-full font-semibold hover:bg-gray-300 transition-colors">View Events</a>
+                </div>
+            </div>
+        </section>
+
+    <!-- About Section -->
+        <section id="about" class="mb-12">
+            <h3 class="text-3xl md:text-4xl font-bold text-center mb-6"><span class="gdg-blue">About</span> <span class="gdg-red">AAGAAZ'25</span></h3>
+            <div class="gdg-card p-6 rounded-lg text-lg text-gray-600 leading-relaxed text-center border-l-4 border-gdg-green">
+                AAGAAZ'25 is a dynamic Youth Fest designed to inspire the next generation of innovators and leaders. With a strong GDG theme, our event focuses on fostering technical skills, entrepreneurial spirit, and community building. Join us for a unique experience of hands-on workshops, insightful discussions, and fun-filled activities.
+                <div class="mt-6">
+                     <a href="/code_html/pages/about.html" class="gdg-bg-blue text-white px-6 py-3 rounded-full font-semibold glow-button">View More</a>
+                </div>
+            </div>
+        </section>
+    
+    <!-- Schedule Section -->
+        <section id="schedule" class="mb-12">
+            <h3 class="text-3xl md:text-4xl font-bold text-center mb-8"><span class="gdg-yellow">Event</span> <span class="gdg-green">Schedule</span></h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Day 1 Card -->
+                <div class="gdg-card p-6 rounded-xl border-t-4 border-gdg-blue">
+                    <h4 class="text-2xl font-bold mb-2">Day 1</h4>
+                    <p class="text-sm text-gray-500 mb-4">Kalpvriksha Auditorium</p>
+                    <ul class="space-y-3">
+                        <li>
+                            <h5 class="font-semibold text-gray-800">GDG Lead & Member Felicitation Program</h5>
+                            <p class="text-gray-500 text-sm">Honoring community contributions.</p>
+                        </li>
+                        <li>
+                            <h5 class="font-semibold text-gray-800">Co-founder Interactive Session</h5>
+                            <p class="text-gray-500 text-sm">Real-world entrepreneurial insights.</p>
+                        </li>
+                    </ul>
+                </div>
+                
+         <!-- Day 2 Card -->
+                <div class="gdg-card p-6 rounded-xl border-t-4 border-gdg-red">
+                    <h4 class="text-2xl font-bold mb-2">Day 2</h4>
+                    <p class="text-sm text-gray-500 mb-4">Seminar Hall (IMS)</p>
+                    <ul class="space-y-3">
+                        <li>
+                            <h5 class="font-semibold text-gray-800">Hack Tour Workshop (Web3)</h5>
+                            <p class="text-gray-500 text-sm">Hands-on Web3 development.</p>
+                        </li>
+                        <li>
+                            <h5 class="font-semibold text-gray-800">Scratch to MVP Workshop (AI Tools)</h5>
+                            <p class="text-gray-500 text-sm">Build MVPs with no-code/low-code AI.</p>
+                        </li>
+                        <li>
+                            <h5 class="font-semibold text-gray-800">Model United Nations (MUN)</h5>
+                            <p class="text-gray-500 text-sm">Explore global issues & leadership.</p>
+                        </li>
+                    </ul>
+                </div>
+        <!-- Day 3 Card -->
+                <div class="gdg-card p-6 rounded-xl border-t-4 border-gdg-green">
+                    <h4 class="text-2xl font-bold mb-2">Day 3</h4>
+                    <p class="text-sm text-gray-500 mb-4">Kalpvriksha Auditorium</p>
+                    <ul class="space-y-3">
+                        <li>
+                            <h5 class="font-semibold text-gray-800">Model United Nations (MUN)</h5>
+                            <p class="text-gray-500 text-sm">Continued debates and presentations.</p>
+                        </li>
+                        <li>
+                            <h5 class="font-semibold text-gray-800">Fun Activities & Closing Ceremony</h5>
+                            <p class="text-gray-500 text-sm">Games, prize distribution, and fest conclusion.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+         <!-- Events Section -->
+        <section id="events" class="mb-12">
+            <h3 class="text-3xl md:text-4xl font-bold text-center mb-8"><span class="gdg-blue">Featured</span> <span class="gdg-yellow">Events</span></h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Web3 Card -->
+                <div class="gdg-card p-6 rounded-xl border-b-4 border-gdg-blue">
+                    <h4 class="text-2xl font-bold text-gdg-blue mb-2">Hack Tour Workshop (Web3)</h4>
+                    <p class="text-gray-600 mb-4">High-energy, hands-on session on Web3 technologies, blockchain, and dApps.</p>
+                    <a href="/code_html/pages/event.html" class="gdg-bg-blue text-white px-4 py-2 rounded-full font-semibold text-sm hover:bg-opacity-80 transition-colors">Learn More</a>
+                </div>
+                <!-- AI Tools Card -->
+                <div class="gdg-card p-6 rounded-xl border-b-4 border-gdg-red">
+                    <h4 class="text-2xl font-bold text-gdg-red mb-2">Scratch to MVP Workshop (AI)</h4>
+                    <p class="text-gray-600 mb-4">Build a Minimum Viable Product using no-code/low-code AI tools. Paid entry, certificate included.</p>
+                    <a href="/code_html/pages/event.html" class="gdg-bg-red text-white px-4 py-2 rounded-full font-semibold text-sm hover:bg-opacity-80 transition-colors">Learn More</a>
+                </div>
+                <!-- MUN Card -->
+                <div class="gdg-card p-6 rounded-xl border-b-4 border-gdg-green">
+                    <h4 class="text-2xl font-bold text-gdg-green mb-2">Model United Nations (MUN)</h4>
+                    <p class="text-gray-600 mb-4">A platform to explore global issues, develop leadership skills, and enhance critical thinking.</p>
+                    <a href="/code_html/pages/event.html" class="gdg-bg-green text-white px-4 py-2 rounded-full font-semibold text-sm hover:bg-opacity-80 transition-colors">Learn More</a>
+                </div>
+            </div>
+        </section>
+    
+    
+        <!-- Footer Section -->
+    <footer class="w-full bg-white border-t border-gray-200 py-6 px-4 md:px-8 lg:px-12 text-center text-gray-600">
+        <p>&copy; 2024 AAGAAZ'25. All rights reserved.</p>
+        <p class="mt-2">Organized by <span class="font-bold">GDG SUI | Sage University | Sunstone</span></p>
+    </footer>
+    <script src="script.js"></script>   
+</body>
+</html>
